@@ -2,7 +2,7 @@
   "project": "BESAZ",
   "mode": "INNOVATION_SANDBOX",
   "authority": "NONE",
-  "generated_at_unix": 1797022583,
+  "generated_at_unix": 1797104507,
   "execution_scope": "DETERMINISTIC_SYNTHETIC_SMOKE_TESTS",
   "architecture_component_count": 15,
   "candidate_count": 8,
@@ -247,5 +247,5 @@
     "failure must remain visible",
     "promotion requires explicit verification and approval"
   ],
-  "run_id": "48873964959"
+  "run_id": "49017676296"
 }
